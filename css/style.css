@@ -15684,12 +15684,6 @@ section.cta.blonde .rts-cts-area {
   width: 20px;
   opacity: 0.65;
 }
-.rts-copyright-area-one .copyright-wrapper .teequest-link {
-  transition: all 0.25s ease;
-}
-.rts-copyright-area-one .copyright-wrapper .teequest-link:hover {
-  color: rgba(255, 255, 255, 0.65);
-}
 @media only screen and (max-width: 575px) {
   .rts-copyright-area-one .copyright-wrapper {
     padding-top: 1rem;

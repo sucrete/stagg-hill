@@ -133,10 +133,6 @@
         width: 20px;
         opacity: 0.65;
       }
-      transition: all 0.25s ease;
-      &:hover {
-        color: rgba(255, 255, 255, 0.65);
-      }
     }
     @media #{$large-mobile} {
       padding-top: 1rem;

@@ -237,11 +237,7 @@ export class Footer extends LitElement {
                         </a>
                       </p>
                     </div>
-                    <a
-                      class="teequest-link no-underline"
-                      href="https://portal.teequest.net/portal"
-                      target="_blank"
-                    >
+                    <span class="teequest-link no-underline">
                       <svg
                         class="svg-inline--fa fa-gears"
                         aria-hidden="true"
@@ -259,7 +255,7 @@ export class Footer extends LitElement {
                         ></path>
                       </svg>
                       Powered by TeeQuest
-                    </a>
+                    </span>
                   </div>
                 </div>
               </div>
