@@ -35,6 +35,9 @@
 
     <!-- footer Lit component -->
     <script type="module" src="./lit/footer.js"></script>
+
+    <!-- rates data (Sanity) -->
+    <script defer src="assets/js/ratesBuilder.js"></script>
   </head>
 
   <body>
@@ -73,7 +76,7 @@
       <div class="container">
         <div class="row">
           <!-- weekday fees table -->
-          <div
+          <div data-sanity-doc="weekdayRates"
             class="table-wrapper-basic-fees wow fadeInUp"
             data-wow-offset="120"
             data-wow-delay=".9s"
@@ -132,7 +135,7 @@
           </div>
 
           <!-- weekend fees table -->
-          <div
+          <div data-sanity-doc="weekendRates"
             class="table-wrapper-basic-fees wow fadeInUp"
             data-wow-offset="120"
             data-wow-delay=".1s"
@@ -192,7 +195,7 @@
           </div>
 
           <!-- twighlight rates table -->
-          <div
+          <div data-sanity-doc="twilightRates"
             class="table-wrapper-basic-fees wow fadeInUp"
             data-wow-offset="120"
             data-wow-delay=".1s"
@@ -234,7 +237,7 @@
           </div>
 
           <!-- non-standard rates -->
-          <div
+          <div data-sanity-doc="nonStandardRates"
             class="table-wrapper wow fadeInUp"
             data-wow-offset="120"
             data-wow-delay=".1s"
@@ -289,7 +292,7 @@
           </div>
 
           <!-- trail fee -->
-          <div
+          <div data-sanity-doc="trailFees"
             class="table-wrapper wow fadeInUp"
             data-wow-offset="120"
             data-wow-delay=".1s"
@@ -322,7 +325,7 @@
           </div>
 
           <!-- range table -->
-          <div
+          <div data-sanity-doc="drivingRangeRates"
             class="table-wrapper-range wow fadeInUp"
             data-wow-offset="120"
             data-wow-delay=".1s"
@@ -368,7 +371,7 @@
           </div>
 
           <!-- punch cards table -->
-          <div
+          <div data-sanity-doc="pushCartRates"
             class="table-wrapper-punch-cards wow fadeInUp"
             data-wow-offset="120"
             data-wow-delay=".1s"

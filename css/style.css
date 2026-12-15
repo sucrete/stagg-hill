@@ -18128,10 +18128,14 @@ header.header-three .sub-dropdown .submenu.third-lvl.base {
   justify-content: center;
 }
 
-/* Column content authored in TinyMCE. Inherits site typography; just guard media. */
+/* Column content authored in TinyMCE. Inherits site typography; just guard media.
+   Height is !important because a TinyMCE resize can save a fixed pixel height
+   inline; once max-width narrows the image, that height leaves empty space.
+   border-radius overrides the 1rem older inserts saved inline. */
 .tinymce-content img {
   max-width: 100%;
-  height: auto;
+  height: auto !important;
+  border-radius: 0 !important;
 }
 
 .tinymce-content > :first-child {

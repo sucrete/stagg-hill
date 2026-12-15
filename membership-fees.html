@@ -38,6 +38,9 @@
 
     <!-- footer Lit component -->
     <script type="module" src="./lit/footer.js"></script>
+
+    <!-- rates data (Sanity) -->
+    <script defer src="assets/js/ratesBuilder.js"></script>
   </head>
 
   <body>
@@ -82,6 +85,7 @@
             data-wow-delay=".9s"
           >
             <div
+              data-sanity-doc="membershipPreface"
               class="row table-preface extra-padding-on-the-bottom justify-content-between"
             >
               <div class="col-12">
@@ -146,7 +150,7 @@
             </div>
 
             <!--* Bogey Memberships table -->
-            <table>
+            <table data-sanity-doc="bogeyMembership">
               <thead>
                 <tr>
                   <th scope="col">
@@ -209,7 +213,7 @@
             </table>
 
             <!--* Par Memberships table -->
-            <table>
+            <table data-sanity-doc="parMembership">
               <thead>
                 <tr>
                   <th scope="col">
@@ -271,7 +275,7 @@
             </table>
 
             <!--* Birdie Memberships table -->
-            <table>
+            <table data-sanity-doc="birdieMembership">
               <thead>
                 <tr>
                   <th scope="col">
@@ -333,7 +337,7 @@
             </table>
 
             <!--* Eagle Memberships table -->
-            <table>
+            <table data-sanity-doc="eagleMembership">
               <thead>
                 <tr>
                   <th scope="col">
@@ -416,7 +420,7 @@
           </div>
 
           <!--* member cart fees table -->
-          <div
+          <div data-sanity-doc="memberCartFees"
             class="table-wrapper-basic-fees wow fadeInUp"
             data-wow-offset="120"
             data-wow-delay=".1s"
@@ -461,7 +465,7 @@
           </div>
 
           <!-- twighlight rates table -->
-          <div
+          <div data-sanity-doc="businessMemberships"
             class="table-wrapper-basic-fees wow fadeInUp"
             data-wow-offset="120"
             data-wow-delay=".1s"
