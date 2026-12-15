@@ -18137,6 +18137,10 @@ header.header-three .sub-dropdown .submenu.third-lvl.base {
   height: auto !important;
   border-radius: 0 !important;
 }
+.tinymce-content ul,
+.tinymce-content ol {
+  margin-top: 0;
+}
 
 .tinymce-content > :first-child {
   margin-top: 0;
