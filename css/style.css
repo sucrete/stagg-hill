@@ -14777,6 +14777,23 @@ section.calendar-section .container #calendar .fc-view-harness .fc-daygrid table
   opacity: 0.23;
 }
 
+.consulting-step .no-events-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Sackers";
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  text-transform: lowercase;
+  color: rgb(184, 184, 184);
+}
+.consulting-step .no-events-message .no-events-icon {
+  height: 12px;
+  width: auto;
+  margin-right: 15px;
+  opacity: 0.23;
+}
+
 .events-list-container {
   margin-top: -84px;
 }

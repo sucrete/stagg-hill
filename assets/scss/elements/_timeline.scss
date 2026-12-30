@@ -370,3 +370,16 @@
     }
   }
 }
+// Empty state when a timeline has no events (matches calendar list view note)
+.consulting-step .no-events-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  @include monospaced(rgb(184 184 184));
+  .no-events-icon {
+    height: 12px;
+    width: auto;
+    margin-right: 15px;
+    opacity: 0.23;
+  }
+}

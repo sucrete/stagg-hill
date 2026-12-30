@@ -100,7 +100,9 @@
           variant === "league" ? leagueItem(ev) : tournamentItem(ev, showButton)
         )
         .join("");
-      step.innerHTML = `<div class="timeline-line"></div>${items}`;
+      step.innerHTML = items
+        ? `<div class="timeline-line"></div>${items}`
+        : `<div class="no-events-message"><img class="no-events-icon injectable" src="assets/images/icons/no-events.svg"/>no events scheduled</div>`;
       if (window.SVGInject) {
         window.SVGInject(step.querySelectorAll("img.injectable"));
       }
